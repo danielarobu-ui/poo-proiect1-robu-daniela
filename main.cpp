@@ -161,7 +161,6 @@ public:
         else cout << "NU";
         cout << " | Pret FINAL: " << calculeazaPretFinal() << " lei\n";
     }
-
     void scrieInRaport(ofstream &g) override {
         Bilet::scrieInRaport(g);
         g << " | Student: ";
